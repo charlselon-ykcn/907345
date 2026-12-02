@@ -3,7 +3,7 @@
 将四张照片裁成几何形状，在三组包豪斯动态海报中重组，适合活动与视觉主题展示。
 
 模板与完整下载: https://motiongit.com/@prism-studio/visual-art-c-collage
-版本: 2.6.5
+版本: 2.6.6
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料

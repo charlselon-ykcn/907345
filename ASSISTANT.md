@@ -3,7 +3,7 @@
 Recompose four photos as geometric shapes across three Bauhaus-inspired animated posters.
 
 Template & full download: https://motiongit.com/@prism-studio/visual-art-c-collage
-Version: 2.6.7
+Version: 2.6.8
 Demo available. Check the official page for current download availability.
 
 ## Technical reference
